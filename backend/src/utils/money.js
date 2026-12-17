@@ -1,0 +1,4 @@
+// Arrondi monétaire à 2 décimales (évite les erreurs de flottants accumulées)
+const round2 = (n) => Math.round((Number(n) + Number.EPSILON) * 100) / 100;
+
+module.exports = { round2 };
